@@ -6,4 +6,4 @@
 
 Профиль команды - https://ctftime.org/team/150251
 
-Сайт проекта - http://pd-2021-2-ctf.std-1679.ist.mospolytech.ru/
+Сайт проекта - http://ctf-junior-pd-2022-1.std-1693.ist.mospolytech.ru/
